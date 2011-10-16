@@ -5,6 +5,7 @@
 1. [Disable Multiverse-Adventure](#wiki-disable)
 1. [Set template](#wiki-settemplate)
 1. [Write Changes](#wiki-flush)
+1. [Reset world](#wiki-reset)
 
 ## <a name="intro"></a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
@@ -74,3 +75,15 @@ Allows you to write the current state of the world to the template.
 `mva write, mvawrite, mva write template, mvawrite template, mvawritetemplate, mva writetemplate, mva flush, mvaflush`
 #### Permission:
 `multiverse.adventure.flush`
+
+## <a name="reset"></a>Reset world
+#### Description:
+Allows you to reset a world manually.
+#### Usage:
+`/mva reset [WORLD]`
+#### Example:
+`/mva reset myadventure`
+#### Aliases:
+`mva reset, mvareset`
+#### Permission:
+`multiverse.adventure.reset`
