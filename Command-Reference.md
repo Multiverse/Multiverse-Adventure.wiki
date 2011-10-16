@@ -61,3 +61,15 @@ Allows you to set the name of a world's template-folder.
 `mva set template, mvaset template, mvasettemplate, mva settemplate`
 #### Permission:
 `multiverse.adventure.set.template`
+
+## <a name="settemplate"></a>Write changes
+#### Description:
+Allows you to write the current state of the world to the template.
+#### Usage:
+`/mva write [WORLD]`
+#### Example:
+`/mva write myadventure`
+#### Aliases:
+`mva write, mvawrite, mva write template, mvawrite template, mvawritetemplate, mva writetemplate, mva flush, mvaflush`
+#### Permission:
+`multiverse.adventure.flush`
