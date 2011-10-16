@@ -1,9 +1,10 @@
 ## <a name="top"></a>Index
 1. [Introduction](#wiki-intro)
 1. [List Command](#wiki-list)
-1. [Create Portal](#wiki-enable)
-1. [Remove Portal](#wiki-disable)
-1. [Modify Portal](#wiki-settemplate)
+1. [Enable Multiverse-Adventure](#wiki-enable)
+1. [Disable Multiverse-Adventure](#wiki-disable)
+1. [Set template](#wiki-settemplate)
+1. [Write Changes](#wiki-flush)
 
 ## <a name="intro"></a>Introduction
 In Multiverse 2, we have included a handy new help system. To access this help, simply type:
@@ -62,7 +63,7 @@ Allows you to set the name of a world's template-folder.
 #### Permission:
 `multiverse.adventure.set.template`
 
-## <a name="settemplate"></a>Write changes
+## <a name="flush"></a>Write changes
 #### Description:
 Allows you to write the current state of the world to the template.
 #### Usage:
