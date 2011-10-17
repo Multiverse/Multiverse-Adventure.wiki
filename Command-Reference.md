@@ -24,7 +24,8 @@ Displays a listing of all loaded AdventureWorlds.
 #### Usage:
 `/mva list`
 #### Aliases:
-`mva list, mvalist`
+`mva list`   
+`mvalist`
 #### Permission:
 `multiverse.adventure.list`
 
@@ -36,7 +37,8 @@ Converts a normal world into an AdventureWorld.
 #### Example:
 `/mva enable adventureworld`
 #### Aliases:
-`mva enable, mvaenable`
+`mva enable`   
+`mvaenable`
 #### Permission:
 `multiverse.adventure.enable`
 
@@ -48,7 +50,8 @@ Converts an AdventureWorld back into a normal world.
 #### Example:
 `/mva disable adventureworld`
 #### Aliases:
-`mva disable, mvadisable`
+`mva disable`   
+`mvadisable`
 #### Permission:
 `multiverse.adventure.disable`
 
@@ -60,7 +63,10 @@ Allows you to set the name of a world's template-folder.
 #### Example:
 `/mva set template mytemplate`
 #### Aliases:
-`mva set template, mvaset template, mvasettemplate, mva settemplate`
+`mva set template`   
+`mvaset template`   
+`mvasettemplate`   
+`mva settemplate`
 #### Permission:
 `multiverse.adventure.set.template`
 
@@ -72,7 +78,15 @@ Allows you to write the current state of the world to the template.
 #### Example:
 `/mva write myadventure`
 #### Aliases:
-`mva write, mvawrite, mva write template, mvawrite template, mvawritetemplate, mva writetemplate, mva flush, mvaflush`
+TODO: Not sure all of these are right...
+`mva write
+`mvawrite`   
+`mva write template`   
+`mvawrite template`   
+`mvawritetemplate`   
+`mva writetemplate`   
+`mva flush`   
+`mvaflush`
 #### Permission:
 `multiverse.adventure.flush`
 
