@@ -78,8 +78,8 @@ Allows you to write the current state of the world to the template.
 #### Example:
 `/mva write myadventure`
 #### Aliases:
-TODO: Not sure all of these are right...
-`mva write
+TODO: Not sure all of these are right...   
+`mva write`
 `mvawrite`   
 `mva write template`   
 `mvawrite template`   
