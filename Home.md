@@ -8,6 +8,8 @@
  * Installing [[Multiverse-Adventure|Installing-Adventure]]
  * A [[Basic tutorial]]
 
+---
+
 ## Advanced
 
  * A complete [[Command Reference]]
