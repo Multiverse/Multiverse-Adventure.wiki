@@ -12,7 +12,7 @@ Before you can use Multiverse-Adventure, you'll need...
 2. Multiverse-Adventure should now be enabled for that world! Yep, it's as easy as that! :)
 
 ### Configuring it
-Your Multiverse-Adventure should have copied your world-folder to "[WORLD-NAME].template". Whenever a player enters it, it is set "active" after a given amout of time. Then, after the last player leaves it and another amount of time passes, MVA resets it.
+Your Multiverse-Adventure should have copied your world-folder to "[WORLD-NAME].template". Whenever a player enters it, it is set "active" after a given amout of time (``activationdelay``). Then, after the last player leaves it and another amount of time passes (``resetdelay``), MVA resets it.
 
 You can configure the name of the template-folder with ````/mva set template [NEWNAME]````.
 **_The other options are currently only configurable in the file, commands for them are coming soon!_**
