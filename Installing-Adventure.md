@@ -2,7 +2,7 @@ Multiverse-Adventure is very easy to install.
 
 ### Step 1: Make sure you have at least CraftBukkit Recommended Build(RB)
 Grab latest version from [here](http://ci.bukkit.org/job/dev-CraftBukkit/Recommended/).
-
+(Doesn't work if you haven't got the permission)
 ### Step 2: Make sure you have the very latest Multiverse-Core Awesome Build(AB)
 Grab latest version from [here](http://bukkit.onarandombox.com/multiverse-core/Multiverse-Core.jar). Put it in your plugins folder.
 
