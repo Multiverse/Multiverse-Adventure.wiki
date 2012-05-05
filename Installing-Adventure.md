@@ -9,6 +9,7 @@ If you need help installing Multiverse-Core, [here's a short how-to](https://git
 
 ### Step 3: Download the latest Multiverse-Adventure Awesome Build(AB)
 Coming soon!
+For now, you can grab a Dev Build from [here](http://ci.onarandombox.com/job/Multiverse-Adventure/).
 
 ### Step 4: Start your server
 Go.
