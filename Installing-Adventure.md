@@ -1,22 +1,15 @@
-New Page Edit Page Page History
 Multiverse-Adventure is very easy to install.
 
-Step 1: Make sure you have at least CraftBukkit Recommended Build(RB)
+### Step 1: Make sure you have at least CraftBukkit Recommended Build(RB)
+Grab latest version from [here](http://ci.bukkit.org/job/dev-CraftBukkit/Recommended/).
+### Step 2: Make sure you have the very latest Multiverse-Core Awesome Build(AB)
+Grab latest version from [here](http://bukkit.onarandombox.com/multiverse-core/Multiverse-Core.jar). Put it in your plugins folder.
 
-Grab latest version from here.
+If you need help installing Multiverse-Core, [here's a short how-to](https://github.com/Multiverse/Multiverse-Core/wiki/Install-Multiverse-Core).
 
-Step 2: Make sure you have the very latest Multiverse-Core Awesome Build(AB)
+### Step 3: Download the latest Multiverse-Adventure Awesome Build(AB)
+Coming soon!
+For now, you can grab a Dev Build from [here](http://ci.onarandombox.com/job/Multiverse-Adventure/).
 
-Grab latest version from here. Put it in your plugins folder.
-
-If you need help installing Multiverse-Core, here's a short how-to.
-
-Step 3: Download the latest Multiverse-Adventure Awesome Build(AB)
-
-Coming soon! For now, you can grab a Dev Build from here.
-
-Step 4: Start your server
-
+### Step 4: Start your server
 Go.
-
-
