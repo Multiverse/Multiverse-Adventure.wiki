@@ -14,7 +14,7 @@ In Multiverse 2, we have included a handy new help system. To access this help, 
 
 In order to properly read this command reference, we'll walk through reading the "usage" of a command. 
 #### Command Case
-Whenever reading this wiki or the in game `/mv` help, you should remember that items in __ALL CAPPS__ should be replaced with a variable. Items in lowercase should be typed exactly how they appear. 
+Whenever reading this wiki or the in game `/mv` help, you should remember that items in __ALL CAPS__ should be replaced with a variable. Items in lowercase should be typed exactly how they appear. 
 #### Optional vs. Required Params
 Items inside square braces (`[]`) are __OPTIONAL__ where items inside curly braces (`{}`) are __REQUIRED__ 
 
